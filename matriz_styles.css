@@ -90,7 +90,7 @@ body {
   font-style: normal;
   letter-spacing: 0.5px;
   text-shadow: 0 2px 4px rgba(0,0,0,0.3);
-  text-align: right;
+  text-align: center;
 }
 
 .respuesta {
@@ -110,4 +110,14 @@ body {
 
 .respuesta:hover {
   transform: scale(1.01);
+}
+.matriz {
+  color: #ffeef2;
+  font-family: "BBH Bogle", sans-serif;
+  font-weight: 400;
+  font-size: 28px;
+  font-style: normal;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  text-align: center;
 }
