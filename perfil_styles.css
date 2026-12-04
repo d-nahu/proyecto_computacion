@@ -22,11 +22,30 @@
   color: #dcdbd8;
   font-family: "BBH Bogle", sans-serif;
   font-weight: 400;
-  font-size: 40px;
+  font-size: 48px;
   font-style: normal;
   text-align: left;
 }
 
+.botoncomprobar{
+  background-color: #c6d499a1;
+  color: #293e2f;
+  width: 200px;
+  height: 40px;
+  padding: 10px  15px;
+  margin: 10px;
+  border-radius: 0px;
+  font-size: 15px;
+  font-family: "BBH Bogle", sans-serif;
+  font-style: normal;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-block;
+  text-decoration: none;
+  box-shadow: 5px 4px 6px rgba(53, 17, 17, 0.1);
+  transition: all 0.67s ease;
+  
+}
 
 .foca {
   margin-left: 250px;
